@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./styles/styles.css" type="text/css">
+    <title>Quicklink</title>
+</head>
+
+<body>
+    <input type="checkbox" id="menu-toggle" class="menu-toggle" aria-label="Открыть меню навигации">
+    <div class="body-fade"></div>
+    <div class="total-wrap">
+        <nav>
+            <section class="navigation-menu" id="navigation-menu">
+                <div class="left-side">
+                    <div class="logo">
+                        <img src="./icons/q_l_logo.svg" alt="Логоип Quicklink" class="logo-image-top">
+                        <span class="logo-title">QUICKLINK</span>
+                    </div>
+
+
+                    <div class="top-menu">
+                        <a href="javascript:void(0)" class="top-menu-item enter"><span>Вход</span><img
+                                src="./icons/profile-icon.svg" alt="личный кабинет" class="profile"></a>
+                        <a href="#info-cards" class="top-menu-item menu-top-line">Что это?</a>
+                        <a href="#sample-block" class="top-menu-item menu-top-line">Как это выглядит?</a>
+                        <a href="#pricing-plans" class="top-menu-item menu-top-line">Сколько стоит?</a>
+                        <a href="#faq" class="top-menu-item menu-top-line">FAQ</a>
+                    </div>
+                </div>
+
+
+                <div class="burger-profile-button">
+                    <a href="javascript:void(0)" class="profile">
+                        <img src="./icons/profile-icon.svg" alt="личный кабинет" class="desktop-image">
+                    </a>
+
+                    <label for="menu-toggle" class="burger">
+                        <img src="./icons/burger_menu.svg" alt="Открыть меню навигации" class="burger-image">
+                        <img src="./icons/burger_cross.svg" alt="Закрыть меню навигации" class="close-burger-image">
+                    </label>
+                </div>
+            </section>
+        </nav>
+
+        <div class="container">
+            <section class="project-info">
+                <img src="./images/cell-phone-image.svg" alt="Изображение открытой страницы на телефоне"
+                    class="cell-phone-image">
+
+                <div class="title">Все, что тебе<br>нужно<br>В одной ссылке
+                    <img src="./icons/decor_illustration.svg" alt="декор" class="decor-1">
+                    <img src="./icons/decor_underline.svg" alt="декор" class="decor-2">
+                </div>
+                <div class="description">Присоединяйся к более 50 млн. людей и делись всем, что ты создаешь, курируешь
+                    или
+                    продаешь онлайн. Все в одной ссылке.</div>
+                <div class="create-page-menu">
+                    <input type="email" placeholder="your@mail.com" class="e-mail-input br-18" id="email"
+                        autocomplete="email">
+                    <a href="javascript:void(0)" class="create-page-button br-18">
+                        <div class="button-label">Создать страницу
+                            <img src="./icons/right_arrow.svg" alt="Иконка-ссылка стрелка">
+                        </div>
+                    </a>
+                </div>
+            </section>
+        </div>
+
+        <div class="container">
+            <section class="info-cards" id="info-cards">
+                <div class="info-card br-32">
+                    <img src="./icons/decor_card1.svg" alt="декор" class="card-image-1">
+                    <div class="card-title">Кастомные элементы</div>
+                    <div class="card-info">Создавай и кастомизируй свой профиль за считанные минуты!</div>
+                </div>
+
+                <div class="info-card br-32">
+                    <img src="./icons/decor_card2.svg" alt="декор" class="card-image-2">
+                    <div class="card-title">Подробная аналитика</div>
+                    <div class="card-info">Отслеживай информацию о том, кто и откуда интересовался твоим профилем</div>
+                </div>
+
+                <div class="info-card br-32">
+                    <img src="./icons/decor_card3.svg" alt="декор" class="card-image-3">
+                    <div class="card-title">Короткая ссылка</div>
+                    <div class="card-info">Красивая персональная ссылка на профиль бесплатно!</div>
+                </div>
+            </section>
+        </div>
+
+
+        <div class="container">
+            <section class="sample-block" id="sample-block">
+                <div class="work-experience">
+                    <span>опыт работы</span>
+                    <div class="job-list">
+                        <div class="job-history">
+                            <div class="job-history-company">
+                                <span>Arrival</span>
+                                <span class="job-history-period">
+                                    (2021-по наст. время)
+                                </span>
+                            </div>
+                            <div class="job-history-link">
+                                <a href="https://arrival.com">arrival.com</a>
+                            </div>
+                            <div class="job-history-position">Senior Front-End разработчик</div>
+                        </div>
+
+                        <div class="job-history">
+                            <div class="job-history-company">
+                                <span>Apple</span>
+                                <span class="job-history-period">
+                                    (2018-2021)
+                                </span>
+                            </div>
+                            <div class="job-history-link">
+                                <a href="https://apple.com">apple.com</a>
+                            </div>
+                            <div class="job-history-position">Middle+ Front-End разработчик</div>
+                        </div>
+
+                        <div class="job-history">
+                            <div class="job-history-company">
+                                <span>IBM</span>
+                                <span class="job-history-period">
+                                    (2017-2018)
+                                </span>
+                            </div>
+                            <div class="job-history-link">
+                                <a href="https://ibm.com">ibm.com</a>
+                            </div>
+                            <div class="job-history-position">Middle Front-End разработчик</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="portfolio-item">
+                    <img src="./images/portfolio_project_image.svg" alt="Arrival Dashboard" class="project-photo">
+                    <div class="project">
+                        <div class="project-name">Arrival Dashboard</div>
+                        <p class="project-description">
+                            В качестве лид разработчика участвовал в создании и развитии систем аналитики
+                            для
+                            британского стартапа
+                        </p>
+                        <a href="javascript:void(0)" class="show-project">
+                            <div class="button-label">Посмотреть</div>
+                            <img src="./icons/right_arrow_16_16.svg" alt="Иконка-ссылка стрелка">
+                        </a>
+                    </div>
+                </div>
+
+                <div class="about-me">
+                    <div class="photo">
+                        <img src="./images/avatar.svg" alt="Фото Майкла Найта" class="my-photo">
+                    </div>
+                    <div class="description">
+                        <div class="my-name">Майкл Найт</div>
+                        <p class="short-description">
+                            Помогу превратить программирование из хобби в прибыльную профессию
+                        </p>
+                        <a href="javascript:void(0)" class="write-action">
+                            <div class="button-label">Написать</div>
+                            <img src="./icons/right_arrow_11_11.svg" alt="Иконка-ссылка стрелка">
+                        </a>
+                    </div>
+                </div>
+            </section>
+
+            <section class="trial-free-block br-32">
+                <span>Большое количество кастомизируемых элементов поможет лучше рассказать миру о себе и привлечь новых
+                    клиентов</span>
+                <a href="javascript:void(0)" class="button-wrap br-18">
+                    <div class="button-label">Попробовать бесплатно</div>
+                </a>
+            </section>
+        </div>
+
+
+        <div class="container">
+            <h3>тарифы</h3>
+            <section class="pricing-plans-wrap" id="pricing-plans">
+
+                <div class="price-plan br-32">
+                    <span>базовый</span>
+                    <div class="price">0₽<span>/мес</span></div>
+                    <p>Для тех, кто хочет попробовать сервис</p>
+                    <div class="price-plan-options">
+                        <div class="item"><img src="./icons/check_icon.svg" alt="Иконка галочка"><span>Нет платы за
+                                использование</span></div>
+                        <div class="item"><img src="./icons/check_icon.svg" alt="Иконка галочка"><span>Бесплатный
+                                домен</span></div>
+                        <div class="item"><img src="./icons/check_icon.svg" alt="Иконка галочка"><span>Несколько тем
+                                оформления на выбор</span></div>
+                    </div>
+                    <a href="javascript:void(0)" class="button-wrap br-18">
+                        <div class="button-label">Попробовать</div>
+                    </a>
+                </div>
+
+                <div class="price-plan br-32">
+                    <div class="best-choice br-18">
+                        <p>Лучший выбор</p>
+                    </div>
+                    <span>премиум</span>
+                    <div class="price">250₽<span>/мес</span></div>
+                    <p>Для продвинутых пользователей</p>
+                    <div class="price-plan-options">
+                        <div class="item"><img src="./icons/check_icon.svg" alt="Иконка галочка"><span>Более 100
+                                кастомных элементов</span></div>
+                        <div class="item"><img src="./icons/check_icon.svg" alt="Иконка галочка"><span>Доступ к
+                                аналитике</span></div>
+                        <div class="item"><img src="./icons/check_icon.svg" alt="Иконка галочка"><span>Скидки на
+                                продвижение</span></div>
+                        <div class="item"><img src="./icons/check_icon.svg" alt="Иконка галочка"><span>Бесплатное
+                                хранилище фото</span></div>
+                    </div>
+                    <a href="javascript:void(0)" class="button-wrap br-18">
+                        <div class="button-label">Получить премиум</div>
+                    </a>
+                </div>
+
+            </section>
+        </div>
+
+        <div class="container">
+            <section class="faq" id="faq">
+                <h3>FAQ</h3>
+                <div class="faq-item  br-32">
+                    <details>
+                        <summary class="faq-item-title">Зачем мне нужен Quicklink?</summary>
+                        <p>Это единая ссылка, которую вы можете использовать, чтобы связать вашу аудиторию со всем,
+                            что
+                            вы делаете, и со всем, что вам небезразлично. Это позволяет делиться множеством ссылок в
+                            одной, чтобы ваши подписчики, посетители и клиенты могли найти все, что они ищут, в
+                            одном
+                            месте.</p>
+                        <p>
+                            Вы можете добавить ссылку на Quicklink на платформах социальных сетей, таких как Tiktok
+                            и
+                            Instagram, включить в подписи к электронной почте и даже отобразить в виде QR-кода,
+                            чтобы
+                            ваша офлайн-аудитория связалась с вами онлайн. </p>
+                    </details>
+                </div>
+
+                <div class="faq-item br-32">
+                    <details>
+                        <summary class="faq-item-title">Как я могу использовать свой профиль?</summary>
+                        <p><br></p>
+                    </details>
+                    </details>
+                    </details>
+                </div>
+
+                <div class="faq-item br-32">
+                    <details>
+                        <summary class="faq-item-title">Как много ссылок на профиль я могу создать?</summary>
+                        <p><br></p>
+                    </details>
+                </div>
+
+                <div class="faq-item br-32">
+                    <details>
+                        <summary class="faq-item-title">Что дает премиум подписка?</summary>
+                        <p><br></p>
+                    </details>
+                </div>
+
+                <div class="faq-item br-32">
+                    <details>
+                        <summary class="faq-item-title">Какие ограничения есть на базовом тарифе?</summary>
+                        <p><br></p>
+                    </details>
+                </div>
+            </section>
+        </div>
+
+        <footer>
+            <div class="container">
+                <div class="column-1">
+                    <a href="#navigation-menu" class="logo">
+                        <img src="./icons/q_l_logo_white.svg" alt="">
+                        <p>QUICKLINK</p>
+                    </a>
+                    <div class="socials-links">
+                        <a href="javascript:void(0)">
+                            <img src="./icons/fb_logo.svg" alt="Facebook link">
+                        </a>
+                        <a href="javascript:void(0)">
+                            <img src="./icons/twitter_logo.svg" alt="Twitter link">
+                        </a>
+                        <a href="javascript:void(0)">
+                            <img src="./icons/inst_logo.svg" alt="Instagramm">
+                        </a>
+                        <a href="javascript:void(0)">
+                            <img src="./icons/youtube_logo.svg" alt="YouTube">
+                        </a>
+                    </div>
+                </div>
+                <div class="column">
+                    <a href="javascript:void(0)">Что это?</a>
+                    <a href="javascript:void(0)">Как это работает?</a>
+                    <a href="javascript:void(0)">Сколько стоит?</a>
+                    <a href="javascript:void(0)">FAQ</a>
+                </div>
+                <div class="column">
+                    <a href="javascript:void(0)">Перс. данные</a>
+                    <a href="javascript:void(0)">Безопасность</a>
+                    <a href="javascript:void(0)">Документы</a>
+                    <a href="javascript:void(0)">Политика отмены</a>
+                </div>
+                <div class="column">
+                    <a href="javascript:void(0)">Поддержка</a>
+                    <a href="javascript:void(0)">Компания</a>
+                    <a href="javascript:void(0)">Вакансии</a>
+                    <a href="javascript:void(0)">Партнерам</a>
+                </div>
+            </div>
+        </footer>
+        <a href="javascript:void(0)" class="feedback-form">
+            <img src="./icons/feedback-form.svg" alt="Форма обратной связи">
+        </a>
+    </div>
+</body>
+
+</html>
